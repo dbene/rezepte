@@ -13,12 +13,12 @@
             "state": {
               "type": "split-diff-view",
               "state": {
-                "aFile": "Rezepte/Belgische Waffeln mit Hagelzucker/Belgische Waffeln mit Hagelzucker.md",
-                "bFile": "Rezepte/Belgische Waffeln mit Hagelzucker/Belgische Waffeln mit Hagelzucker.md",
+                "aFile": ".obsidian/workspace.json",
+                "bFile": ".obsidian/workspace.json",
                 "aRef": ""
               },
               "icon": "diff",
-              "title": "Diff: Belgische Waffeln mit Hagelzucker  (Working Tree)"
+              "title": "Diff: workspace.json  (Working Tree)"
             }
           }
         ]
@@ -196,8 +196,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "687015fe4cea2803",
+  "active": "01b50c4b2e4dbe7a",
   "lastOpenFiles": [
+    "README.md",
     "Rezepte/Belgische Waffeln mit Hagelzucker/Bild_2.jpg"
   ]
 }
